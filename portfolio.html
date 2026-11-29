@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our portfolio of web development and design projects by Company Portfolio.">
+    <title>Portfolio - Company Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="portfolio">
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Company Portfolio</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle">🌙</button>
+                <button class="menu-toggle"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+        <div class="scroll-progress"></div>
+    </header>
+
+    <main>
+        <section class="page-header section bg-gradient">
+            <div class="container">
+                <h1 class="text-reveal">Our Portfolio</h1>
+                <p class="fade-in-up">Showcasing our latest projects and creative solutions</p>
+            </div>
+        </section>
+
+        <section class="portfolio-filters section">
+            <div class="container">
+                <div class="filters-container text-center">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                    <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                    <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-grid-section section">
+            <div class="container">
+                <div class="portfolio-grid grid grid-3">
+                    <div class="portfolio-item" data-category="web,design">
+                        <div class="portfolio-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="E-commerce Platform">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Modern E-commerce Platform</h3>
+                            <p class="portfolio-description">Full-featured online store with advanced filtering and payment integration.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link">View Live</a>
+                                <a href="#" class="portfolio-link">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Fitness App">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Fitness Tracking App</h3>
+                            <p class="portfolio-description">Cross-platform mobile app with social features and gamification.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Redux</span>
+                            </div>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link">App Store</a>
+                                <a href="#" class="portfolio-link">Play Store</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="web,design">
+                        <div class="portfolio-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Corporate Website">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Corporate Website Redesign</h3>
+                            <p class="portfolio-description">Complete redesign focusing on user experience and conversion optimization.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">WordPress</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link">View Live</a>
+                                <a href="#" class="portfolio-link">Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="ecommerce">
+                        <div class="portfolio-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="Fashion Store">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Fashion E-commerce Store</h3>
+                            <p class="portfolio-description">Luxury fashion e-commerce with AR try-on features.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Shopify</span>
+                                <span class="tech-tag">WebAR</span>
+                            </div>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link">View Live</a>
+                                <a href="#" class="portfolio-link">Features</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop" alt="Banking App">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Digital Banking App</h3>
+                            <p class="portfolio-description">Secure mobile banking solution with biometric authentication.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">Dart</span>
+                                <span class="tech-tag">AWS</span>
+                            </div>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link">App Store</a>
+                                <a href="#" class="portfolio-link">Security</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="design">
+                        <div class="portfolio-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&h=400&fit=crop" alt="Dashboard Design">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3 class="portfolio-title">Analytics Dashboard</h3>
+                            <p class="portfolio-description">Clean and intuitive dashboard design for data visualization.</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">D3.js</span>
+                            </div>
+                            <div class="portfolio-links">
+                                <a href="#" class="portfolio-link">View Live</a>
+                                <a href="#" class="portfolio-link">Design System</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section section bg-gradient">
+            <div class="container">
+                <div class="cta-content text-center">
+                    <h2 class="text-reveal">Like What You See?</h2>
+                    <p class="fade-in-up">Let's create something amazing together for your business.</p>
+                    <div class="cta-buttons fade-in-up">
+                        <a href="contact.html" class="btn btn-primary btn-lg magnetic">Start Your Project</a>
+                        <a href="services.html" class="btn btn-outline btn-lg magnetic">Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company Portfolio</h3>
+                    <p>Creating modern, innovative digital solutions.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📧</a>
+                        <a href="#" class="social-link">🐙</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">UI/UX Design</a></li>
+                        <li><a href="services.html">Mobile Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📍 123 Business Street, NY 10001</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>✉️ hello@company-portfolio.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Company Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top">↑</button>
+    <script src="js/main.js"></script>
+    <script src="js/portfolio.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

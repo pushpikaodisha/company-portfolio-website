@@ -1,0 +1,8 @@
+.animate-on-scroll, .fade-in-up, .stagger-item {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.card-hover-lift { transition: transform 0.25s ease; }
+.card-hover-lift:hover { transform: translateY(-4px); }

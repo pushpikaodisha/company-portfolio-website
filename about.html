@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Company Portfolio - Our mission, vision, team, and journey in creating exceptional digital solutions.">
+    <meta name="keywords" content="about us, company, team, mission, vision, web development">
+    <meta name="author" content="Company Portfolio">
+    
+    <title>About Us - Company Portfolio</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏢</text></svg>">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Additional styles for About page -->
+    <style>
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+        
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background: var(--primary-200);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+            border-radius: 2px;
+        }
+        
+        .timeline-item {
+            position: relative;
+            background: transparent;
+            width: 50%;
+            padding: 20px 40px;
+            box-sizing: border-box;
+            margin-bottom: 40px;
+        }
+        
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--primary-500);
+            border: 4px solid var(--white);
+            border-radius: 50%;
+            top: 30px;
+            z-index: 1;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+        
+        .timeline-item:nth-child(odd)::after {
+            right: -12px;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            text-align: left;
+        }
+        
+        .timeline-item:nth-child(even)::after {
+            left: -12px;
+        }
+        
+        .timeline-content {
+            background: var(--surface);
+            padding: 30px;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border);
+            transition: var(--transition-normal);
+        }
+        
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .timeline-year {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--primary-600);
+            margin-bottom: 10px;
+        }
+        
+        .timeline-title {
+            font-size: var(--text-xl);
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+        
+        .timeline-description {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        
+        .team-member {
+            text-align: center;
+            transition: var(--transition-normal);
+        }
+        
+        .team-member:hover {
+            transform: translateY(-10px);
+        }
+        
+        .member-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary-100);
+            margin-bottom: 20px;
+            transition: var(--transition-normal);
+        }
+        
+        .team-member:hover .member-photo {
+            border-color: var(--primary-500);
+            box-shadow: var(--shadow-glow);
+        }
+        
+        .member-name {
+            font-size: var(--text-xl);
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: var(--text-primary);
+        }
+        
+        .member-role {
+            color: var(--primary-600);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .member-bio {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        
+        .member-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .member-social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--surface-variant);
+            color: var(--text-secondary);
+            border-radius: 50%;
+            text-decoration: none;
+            transition: var(--transition-normal);
+        }
+        
+        .member-social a:hover {
+            background: var(--primary-500);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .value-item {
+            background: var(--surface);
+            padding: 40px 30px;
+            border-radius: var(--radius-xl);
+            text-align: center;
+            border: 1px solid var(--border);
+            transition: var(--transition-normal);
+        }
+        
+        .value-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+            border-color: var(--primary-200);
+        }
+        
+        .value-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .value-title {
+            font-size: var(--text-xl);
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+        
+        .value-description {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        
+        @media (max-width: 768px) {
+            .timeline::after {
+                left: 20px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 60px;
+                text-align: left;
+                left: 0;
+            }
+            
+            .timeline-item::after {
+                left: 8px;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+            
+            .timeline-item:nth-child(even)::after {
+                left: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Immediate Theme Script -->
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme') || 
+                (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+    <!-- Skip Navigation Link -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo" aria-label="Company Portfolio Home">
+                Company Portfolio
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle dark/light mode">
+                    🌙
+                </button>
+                
+                <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Scroll Progress Indicator -->
+        <div class="scroll-progress"></div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="page-header section bg-gradient">
+            <div class="container">
+                <div class="page-header-content text-center">
+                    <h1 class="text-reveal">About Company Portfolio</h1>
+                    <p class="fade-in-up">Passionate professionals dedicated to creating exceptional digital experiences</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Company Overview -->
+        <section class="company-overview section">
+            <div class="container">
+                <div class="grid grid-2">
+                    <div class="content-column fade-in-left">
+                        <h2 class="text-reveal">Our Story</h2>
+                        <p>Founded in 2020, Company Portfolio began as a vision to bridge the gap between innovative technology and exceptional user experiences. What started as a small team of passionate developers and designers has grown into a full-service digital agency.</p>
+                        
+                        <p>We believe that great digital products are born from the intersection of creativity, technology, and strategic thinking. Our journey has been marked by continuous learning, adaptation, and a relentless focus on delivering value to our clients.</p>
+                        
+                        <p>Today, we're proud to have worked with over 50 clients across various industries, helping them transform their digital presence and achieve their business goals.</p>
+                        
+                        <div class="company-stats">
+                            <div class="stat-row">
+                                <div class="stat">
+                                    <div class="counter" data-target="150" data-suffix="+">0+</div>
+                                    <span>Projects Delivered</span>
+                                </div>
+                                <div class="stat">
+                                    <div class="counter" data-target="50" data-suffix="+">0+</div>
+                                    <span>Happy Clients</span>
+                                </div>
+                                <div class="stat">
+                                    <div class="counter" data-target="5" data-suffix=" Years">0 Years</div>
+                                    <span>Experience</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="image-column fade-in-right">
+                        <div class="image-container parallax-element" data-parallax="0.2">
+                            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=600&fit=crop&crop=center" 
+                                 alt="Our office workspace" 
+                                 loading="lazy"
+                                 class="img-hover-zoom">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Mission & Vision -->
+        <section class="mission-vision section bg-gradient">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="text-reveal">Mission & Vision</h2>
+                    <p class="fade-in-up">Guiding principles that drive everything we do</p>
+                </div>
+                
+                <div class="grid grid-2">
+                    <div class="mission-card card card-hover-lift fade-in-left">
+                        <div class="card-icon">🎯</div>
+                        <h3>Our Mission</h3>
+                        <p>To empower businesses with innovative digital solutions that drive growth, enhance user experiences, and create lasting value. We strive to be the trusted partner that transforms ideas into impactful digital realities.</p>
+                    </div>
+                    
+                    <div class="vision-card card card-hover-lift fade-in-right">
+                        <div class="card-icon">🔮</div>
+                        <h3>Our Vision</h3>
+                        <p>To be recognized as a leading digital agency that shapes the future of web experiences. We envision a world where technology seamlessly integrates with human needs, creating meaningful connections between brands and their audiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Company Timeline -->
+        <section class="company-timeline section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="text-reveal">Our Journey</h2>
+                    <p class="fade-in-up">Key milestones in our company's growth and evolution</p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2020</div>
+                            <h3 class="timeline-title">Company Founded</h3>
+                            <p class="timeline-description">Company Portfolio was established with a vision to create exceptional digital experiences. Started with a small team of 3 passionate individuals.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2021</div>
+                            <h3 class="timeline-title">First Major Client</h3>
+                            <p class="timeline-description">Secured our first enterprise client and delivered a comprehensive e-commerce platform that increased their online sales by 300%.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2022</div>
+                            <h3 class="timeline-title">Team Expansion</h3>
+                            <p class="timeline-description">Grew our team to 10 members, adding specialists in UI/UX design, mobile development, and digital marketing.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2023</div>
+                            <h3 class="timeline-title">50+ Projects Milestone</h3>
+                            <p class="timeline-description">Celebrated the completion of over 50 successful projects across various industries, establishing our reputation for quality and reliability.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2024</div>
+                            <h3 class="timeline-title">Industry Recognition</h3>
+                            <p class="timeline-description">Received multiple awards for web design excellence and was featured in leading industry publications.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <div class="timeline-year">2025</div>
+                            <h3 class="timeline-title">Future Growth</h3>
+                            <p class="timeline-description">Expanding our services to include AI integration, advanced analytics, and enterprise solutions to meet evolving client needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Our Team -->
+        <section class="our-team section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="text-reveal">Meet Our Team</h2>
+                    <p class="fade-in-up">The talented individuals behind our success</p>
+                </div>
+                
+                <div class="team-grid grid grid-4">
+                    <div class="team-member stagger-item">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face" 
+                             alt="John Smith - CEO & Founder" 
+                             class="member-photo"
+                             loading="lazy">
+                        <h3 class="member-name">John Smith</h3>
+                        <div class="member-role">CEO & Founder</div>
+                        <p class="member-bio">Visionary leader with 10+ years of experience in web development and digital strategy. Passionate about creating solutions that make a difference.</p>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">📧</a>
+                            <a href="#" aria-label="Twitter">🐦</a>
+                            <a href="#" aria-label="GitHub">🐙</a>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member stagger-item">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616c9dc5d4a?w=400&h=400&fit=crop&crop=face" 
+                             alt="Sarah Johnson - Lead Designer" 
+                             class="member-photo"
+                             loading="lazy">
+                        <h3 class="member-name">Sarah Johnson</h3>
+                        <div class="member-role">Lead UI/UX Designer</div>
+                        <p class="member-bio">Creative designer with a keen eye for detail and user experience. Transforms complex ideas into beautiful, intuitive interfaces.</p>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">📧</a>
+                            <a href="#" aria-label="Dribbble">🎨</a>
+                            <a href="#" aria-label="Behance">🎭</a>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member stagger-item">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face" 
+                             alt="Michael Chen - Senior Developer" 
+                             class="member-photo"
+                             loading="lazy">
+                        <h3 class="member-name">Michael Chen</h3>
+                        <div class="member-role">Senior Developer</div>
+                        <p class="member-bio">Full-stack developer with expertise in modern frameworks and cloud technologies. Brings technical excellence to every project.</p>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">📧</a>
+                            <a href="#" aria-label="GitHub">🐙</a>
+                            <a href="#" aria-label="Stack Overflow">📚</a>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member stagger-item">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face" 
+                             alt="Emily Rodriguez - Project Manager" 
+                             class="member-photo"
+                             loading="lazy">
+                        <h3 class="member-name">Emily Rodriguez</h3>
+                        <div class="member-role">Project Manager</div>
+                        <p class="member-bio">Experienced project manager who ensures smooth delivery and client satisfaction. Expert in agile methodologies and team coordination.</p>
+                        <div class="member-social">
+                            <a href="#" aria-label="LinkedIn">📧</a>
+                            <a href="#" aria-label="Twitter">🐦</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Our Values -->
+        <section class="our-values section bg-gradient">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="text-reveal">Our Core Values</h2>
+                    <p class="fade-in-up">The principles that guide our decisions and actions</p>
+                </div>
+                
+                <div class="values-grid">
+                    <div class="value-item animate-on-scroll">
+                        <span class="value-icon">💡</span>
+                        <h3 class="value-title">Innovation</h3>
+                        <p class="value-description">We constantly explore new technologies and approaches to deliver cutting-edge solutions that give our clients a competitive advantage.</p>
+                    </div>
+                    
+                    <div class="value-item animate-on-scroll">
+                        <span class="value-icon">🤝</span>
+                        <h3 class="value-title">Collaboration</h3>
+                        <p class="value-description">We believe in the power of teamwork, both internally and with our clients, to achieve exceptional results through shared vision and effort.</p>
+                    </div>
+                    
+                    <div class="value-item animate-on-scroll">
+                        <span class="value-icon">🎯</span>
+                        <h3 class="value-title">Excellence</h3>
+                        <p class="value-description">We maintain the highest standards in everything we do, from code quality to customer service, ensuring exceptional outcomes for every project.</p>
+                    </div>
+                    
+                    <div class="value-item animate-on-scroll">
+                        <span class="value-icon">🌱</span>
+                        <h3 class="value-title">Growth</h3>
+                        <p class="value-description">We are committed to continuous learning and improvement, both as individuals and as a company, to better serve our clients and community.</p>
+                    </div>
+                    
+                    <div class="value-item animate-on-scroll">
+                        <span class="value-icon">🔒</span>
+                        <h3 class="value-title">Integrity</h3>
+                        <p class="value-description">We conduct business with honesty and transparency, building trust through reliable communication and ethical practices.</p>
+                    </div>
+                    
+                    <div class="value-item animate-on-scroll">
+                        <span class="value-icon">❤️</span>
+                        <h3 class="value-title">Passion</h3>
+                        <p class="value-description">We love what we do and it shows in our work. Our enthusiasm for creating great digital experiences drives us to go above and beyond.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Call to Action -->
+        <section class="cta-section section">
+            <div class="container">
+                <div class="cta-content text-center">
+                    <h2 class="text-reveal">Ready to Work With Us?</h2>
+                    <p class="fade-in-up">Let's discuss how we can help bring your vision to life with our expertise and passion.</p>
+                    
+                    <div class="cta-buttons fade-in-up">
+                        <a href="contact.html" class="btn btn-primary btn-lg magnetic">
+                            Start a Project
+                        </a>
+                        <a href="portfolio.html" class="btn btn-outline btn-lg magnetic">
+                            View Our Work
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company Portfolio</h3>
+                    <p>Creating modern, innovative digital solutions that drive business growth and deliver exceptional user experiences.</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">📧</a>
+                        <a href="#" class="social-link" aria-label="GitHub">🐙</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#web-development">Web Development</a></li>
+                        <li><a href="services.html#ui-ux-design">UI/UX Design</a></li>
+                        <li><a href="services.html#mobile-development">Mobile Development</a></li>
+                        <li><a href="services.html#consulting">Digital Consulting</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p>📍 123 Business Street<br>New York, NY 10001</p>
+                        <p>📞 <a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                        <p>✉️ <a href="mailto:hello@company-portfolio.com">hello@company-portfolio.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Company Portfolio. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>

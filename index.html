@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Company Portfolio - Professional web development and design services. Creating modern, innovative digital solutions for businesses worldwide.">
+    <meta name="keywords" content="web development, design, portfolio, company, professional services">
+    <meta name="author" content="Company Portfolio">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Company Portfolio - Professional Services">
+    <meta property="og:description" content="Professional web development and design services. Creating modern, innovative digital solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://company-portfolio.com">
+    <meta property="og:image" content="https://company-portfolio.com/images/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Company Portfolio - Professional Services">
+    <meta name="twitter:description" content="Professional web development and design services. Creating modern, innovative digital solutions.">
+    <meta name="twitter:image" content="https://company-portfolio.com/images/twitter-card.jpg">
+    
+    <title>Company Portfolio - Professional Services & Solutions</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏢</text></svg>">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" as="style">
+    
+    <!-- Immediate Theme Script -->
+    <script>
+        // Set theme immediately to prevent FOUC (Flash of Unstyled Content)
+        (function() {
+            const theme = localStorage.getItem('theme') || 
+                (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Company Portfolio",
+        "url": "https://company-portfolio.com",
+        "logo": "https://company-portfolio.com/images/logo.png",
+        "description": "Professional web development and design services",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-555-123-4567",
+            "contactType": "customer service"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip Navigation Link -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo" aria-label="Company Portfolio Home">
+                Company Portfolio
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle dark/light mode">
+                    🌙
+                </button>
+                
+                <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Scroll Progress Indicator -->
+        <div class="scroll-progress"></div>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero section-lg">
+            <div class="container">
+                <div class="hero-content text-center">
+                    <h1 class="hero-title text-gradient">
+                        Welcome to <span class="text-reveal">Company Portfolio</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle fade-in-up">
+                        We are <span class="typing-text" data-strings="Web Developers,UI/UX Designers,Digital Innovators,Creative Professionals"></span>
+                    </p>
+                    
+                    <p class="hero-description fade-in-up">
+                        Creating modern, innovative digital solutions that drive business growth and deliver exceptional user experiences. Let's build something amazing together.
+                    </p>
+                    
+                    <div class="hero-buttons fade-in-up">
+                        <a href="portfolio.html" class="btn btn-primary btn-lg magnetic">
+                            View Our Work
+                        </a>
+                        <a href="contact.html" class="btn btn-outline btn-lg magnetic">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Animated Background Elements -->
+            <div class="hero-bg-elements">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="morphing-blob animated-gradient"></div>
+            </div>
+        </section>
+        
+        <!-- Stats Section -->
+        <section class="stats-section section">
+            <div class="container">
+                <div class="grid grid-4">
+                    <div class="stat-item text-center animate-on-scroll">
+                        <div class="counter" data-target="150" data-suffix="+">0+</div>
+                        <h3>Projects Completed</h3>
+                        <p>Successfully delivered projects across various industries</p>
+                    </div>
+                    
+                    <div class="stat-item text-center animate-on-scroll">
+                        <div class="counter" data-target="50" data-suffix="+">0+</div>
+                        <h3>Happy Clients</h3>
+                        <p>Satisfied clients who trust our expertise and creativity</p>
+                    </div>
+                    
+                    <div class="stat-item text-center animate-on-scroll">
+                        <div class="counter" data-target="5" data-suffix=" Years">0 Years</div>
+                        <h3>Experience</h3>
+                        <p>Years of dedicated service in web development and design</p>
+                    </div>
+                    
+                    <div class="stat-item text-center animate-on-scroll">
+                        <div class="counter" data-target="99" data-suffix="%">0%</div>
+                        <h3>Success Rate</h3>
+                        <p>Track record of delivering projects on time and within budget</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Featured Services Section -->
+        <section class="featured-services section bg-gradient">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="text-reveal">Our Featured Services</h2>
+                    <p class="fade-in-up">Comprehensive digital solutions tailored to your business needs</p>
+                </div>
+                
+                <div class="services-grid grid grid-3">
+                    <div class="service-card card card-hover-lift stagger-item">
+                        <div class="service-icon">
+                            <div class="icon-wrapper">
+                                🌐
+                            </div>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Custom websites and web applications built with modern technologies and best practices.</p>
+                        <ul class="service-features">
+                            <li>Responsive Design</li>
+                            <li>Modern Frameworks</li>
+                            <li>Performance Optimization</li>
+                            <li>SEO Integration</li>
+                        </ul>
+                        <a href="services.html#web-development" class="btn btn-ghost">Learn More</a>
+                    </div>
+                    
+                    <div class="service-card card card-hover-lift stagger-item">
+                        <div class="service-icon">
+                            <div class="icon-wrapper">
+                                🎨
+                            </div>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>User-centered design solutions that create engaging and intuitive digital experiences.</p>
+                        <ul class="service-features">
+                            <li>User Research</li>
+                            <li>Wireframing</li>
+                            <li>Prototyping</li>
+                            <li>Visual Design</li>
+                        </ul>
+                        <a href="services.html#ui-ux-design" class="btn btn-ghost">Learn More</a>
+                    </div>
+                    
+                    <div class="service-card card card-hover-lift stagger-item">
+                        <div class="service-icon">
+                            <div class="icon-wrapper">
+                                📱
+                            </div>
+                        </div>
+                        <h3>Mobile Development</h3>
+                        <p>Native and cross-platform mobile applications that deliver seamless user experiences.</p>
+                        <ul class="service-features">
+                            <li>iOS Development</li>
+                            <li>Android Development</li>
+                            <li>Cross-Platform</li>
+                            <li>App Store Optimization</li>
+                        </ul>
+                        <a href="services.html#mobile-development" class="btn btn-ghost">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Recent Projects Section -->
+        <section class="recent-projects section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="text-reveal">Recent Projects</h2>
+                    <p class="fade-in-up">A showcase of our latest work and creative solutions</p>
+                </div>
+                
+                <div class="projects-grid grid grid-3">
+                    <div class="project-card card card-hover-glow stagger-item">
+                        <div class="project-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop&crop=center" 
+                                 alt="E-commerce Platform" 
+                                 loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="portfolio.html" class="btn btn-primary btn-sm">View Details</a>
+                                    <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">E-commerce</div>
+                            <h3>Modern E-commerce Platform</h3>
+                            <p>A full-featured online store with advanced filtering, payment integration, and admin dashboard.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card card card-hover-glow stagger-item">
+                        <div class="project-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop&crop=center" 
+                                 alt="Corporate Website" 
+                                 loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="portfolio.html" class="btn btn-primary btn-sm">View Details</a>
+                                    <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Corporate</div>  
+                            <h3>Corporate Website Redesign</h3>
+                            <p>Complete redesign of a corporate website with focus on user experience and conversion optimization.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">WordPress</span>
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card card card-hover-glow stagger-item">
+                        <div class="project-image img-hover-zoom">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=600&fit=crop&crop=center" 
+                                 alt="Mobile App" 
+                                 loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <a href="portfolio.html" class="btn btn-primary btn-sm">View Details</a>
+                                    <a href="#" class="btn btn-outline btn-sm">Live Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Mobile App</div>
+                            <h3>Fitness Tracking App</h3>
+                            <p>Cross-platform mobile app for fitness tracking with social features and gamification.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Redux</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <a href="portfolio.html" class="btn btn-primary btn-lg magnetic">
+                        View All Projects
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-us section bg-gradient">
+            <div class="container">
+                <div class="grid grid-2">
+                    <div class="content-column fade-in-left">
+                        <h2 class="text-reveal">Why Choose Our Company?</h2>
+                        <p>We combine creativity, technical expertise, and strategic thinking to deliver exceptional digital solutions that drive business growth.</p>
+                        
+                        <div class="features-list">
+                            <div class="feature-item animate-on-scroll">
+                                <div class="feature-icon">✨</div>
+                                <div class="feature-content">
+                                    <h4>Innovative Solutions</h4>
+                                    <p>We leverage cutting-edge technologies and creative approaches to solve complex challenges.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item animate-on-scroll">
+                                <div class="feature-icon">🎯</div>
+                                <div class="feature-content">
+                                    <h4>Results-Driven</h4>
+                                    <p>Every project is focused on achieving measurable results and ROI for our clients.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item animate-on-scroll">
+                                <div class="feature-icon">🤝</div>
+                                <div class="feature-content">
+                                    <h4>Collaborative Approach</h4>
+                                    <p>We work closely with our clients throughout the entire project lifecycle.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item animate-on-scroll">
+                                <div class="feature-icon">⚡</div>
+                                <div class="feature-content">
+                                    <h4>Fast Delivery</h4>
+                                    <p>Efficient project management ensures timely delivery without compromising quality.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="image-column fade-in-right">
+                        <div class="image-container parallax-element" data-parallax="0.3">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=1000&fit=crop&crop=center" 
+                                 alt="Team collaboration" 
+                                 loading="lazy"
+                                 class="img-hover-zoom">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Call to Action Section -->
+        <section class="cta-section section">
+            <div class="container">
+                <div class="cta-content text-center">
+                    <h2 class="text-reveal">Ready to Start Your Next Project?</h2>
+                    <p class="fade-in-up">Let's collaborate and bring your vision to life with our expertise and creativity.</p>
+                    
+                    <div class="cta-buttons fade-in-up">
+                        <a href="contact.html" class="btn btn-primary btn-lg magnetic">
+                            Get Started Today
+                        </a>
+                        <a href="portfolio.html" class="btn btn-outline btn-lg magnetic">
+                            View Our Work
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company Portfolio</h3>
+                    <p>Creating modern, innovative digital solutions that drive business growth and deliver exceptional user experiences.</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            📘
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            🐦
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            📧
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            🐙
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            📷
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#web-development">Web Development</a></li>
+                        <li><a href="services.html#ui-ux-design">UI/UX Design</a></li>
+                        <li><a href="services.html#mobile-development">Mobile Development</a></li>
+                        <li><a href="services.html#consulting">Digital Consulting</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p>📍 123 Business Street<br>New York, NY 10001</p>
+                        <p>📞 <a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                        <p>✉️ <a href="mailto:hello@company-portfolio.com">hello@company-portfolio.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Company Portfolio. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        ↑
+    </button>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    
+    <!-- Google Analytics (replace with your tracking ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_TRACKING_ID');
+    </script>
+</body>
+</html>
